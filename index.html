@@ -1,0 +1,2123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>दैवशक्ति साधना — Divine Force Training</title>
+    <style>
+        /* ═══════════════════════════════════════════════════════════════
+           DIVINE FORCE TRAINING — SACRED STYLESHEET
+           Ancient Wisdom Meets Modern Design
+           ═══════════════════════════════════════════════════════════════ */
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            /* Core Colors */
+            --bg-primary: #0a0a0a;
+            --bg-secondary: #0d1117;
+            --gold: #d4af37;
+            --gold-light: #f4e4b3;
+            --gold-dark: #c9a84c;
+            --text-primary: #e6e6e6;
+            --text-secondary: #a8a8a8;
+            
+            /* Force Colors */
+            --agni: #ff6b35;
+            --indra: #4cc9f0;
+            --surya: #ffd60a;
+            --vayu: #e0e0e0;
+            --saraswati: #f0f0f0;
+            --vishnu: #1e3a8a;
+            --shiva: #c0c0c0;
+            --lakshmi: #ff69b4;
+            --durga: #dc143c;
+            --brahma: #ffb000;
+            --hanuman: #ff8c42;
+            --guru: #f9c74f;
+            
+            /* Typography */
+            --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            --font-serif: Georgia, "Times New Roman", serif;
+            --font-mono: "SF Mono", Monaco, "Cascadia Code", "Roboto Mono", Menlo, Consolas, monospace;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            background: var(--bg-primary);
+        }
+        
+        body {
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.7;
+            color: var(--text-primary);
+            background: var(--bg-primary);
+            overflow-x: hidden;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           NAVIGATION
+           ═══════════════════════════════════════════════════════════════ */
+        
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 280px;
+            height: 100vh;
+            background: var(--bg-secondary);
+            border-right: 1px solid rgba(212, 175, 55, 0.2);
+            padding: 2rem 1rem;
+            overflow-y: auto;
+            z-index: 1000;
+            transition: transform 0.3s ease;
+        }
+        
+        nav::-webkit-scrollbar {
+            width: 6px;
+        }
+        
+        nav::-webkit-scrollbar-track {
+            background: var(--bg-secondary);
+        }
+        
+        nav::-webkit-scrollbar-thumb {
+            background: var(--gold);
+            border-radius: 3px;
+        }
+        
+        .brand {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        
+        .brand-symbol {
+            font-size: 3rem;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+        
+        .brand-title {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 0.25rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        
+        .brand-subtitle {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .nav-section {
+            margin-bottom: 1.5rem;
+        }
+        
+        .nav-section-title {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text-secondary);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        
+        .nav-links {
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-bottom: 0.25rem;
+        }
+        
+        .nav-links a {
+            display: block;
+            padding: 0.5rem 0.75rem;
+            color: var(--text-primary);
+            text-decoration: none;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+            font-size: 0.9rem;
+        }
+        
+        .nav-links a:hover {
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--gold);
+            transform: translateX(4px);
+        }
+        
+        .nav-links a.active {
+            background: rgba(212, 175, 55, 0.15);
+            color: var(--gold);
+            border-left: 3px solid var(--gold);
+        }
+        
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            position: fixed;
+            top: 1rem;
+            left: 1rem;
+            z-index: 1001;
+            background: var(--gold);
+            color: var(--bg-primary);
+            border: none;
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           MAIN CONTENT
+           ═══════════════════════════════════════════════════════════════ */
+        
+        main {
+            margin-left: 280px;
+            padding: 3rem;
+            max-width: 1200px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           HERO SECTION
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .hero {
+            text-align: center;
+            padding: 4rem 0 6rem;
+            border-bottom: 2px solid rgba(212, 175, 55, 0.2);
+            margin-bottom: 4rem;
+        }
+        
+        .hero-symbol {
+            font-size: 5rem;
+            margin-bottom: 1rem;
+            animation: pulse 3s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.05); opacity: 0.9; }
+        }
+        
+        .hero-title {
+            font-family: var(--font-serif);
+            font-size: 3.5rem;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: 2rem;
+        }
+        
+        .hero-dedication {
+            font-size: 1.1rem;
+            color: var(--gold-light);
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+        
+        .hero-lineage {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           TYPOGRAPHY
+           ═══════════════════════════════════════════════════════════════ */
+        
+        h1 {
+            font-family: var(--font-serif);
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 2rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        
+        h2 {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            color: var(--gold-light);
+            margin-bottom: 1.5rem;
+            margin-top: 3rem;
+            font-weight: 600;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            color: var(--gold-dark);
+            margin-bottom: 1rem;
+            margin-top: 2rem;
+            font-weight: 600;
+        }
+        
+        h4 {
+            font-size: 1.2rem;
+            color: var(--text-primary);
+            margin-bottom: 0.75rem;
+            margin-top: 1.5rem;
+            font-weight: 600;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+        
+        strong {
+            color: var(--gold-light);
+            font-weight: 600;
+        }
+        
+        em {
+            color: var(--gold-dark);
+            font-style: italic;
+        }
+        
+        /* Sanskrit Text */
+        .sanskrit {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            color: var(--gold);
+            line-height: 1.8;
+            font-weight: 500;
+        }
+        
+        .transliteration {
+            font-style: italic;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           SECTIONS
+           ═══════════════════════════════════════════════════════════════ */
+        
+        section {
+            margin-bottom: 5rem;
+            scroll-margin-top: 2rem;
+        }
+        
+        .section-intro {
+            background: rgba(212, 175, 55, 0.05);
+            border-left: 4px solid var(--gold);
+            padding: 2rem;
+            margin-bottom: 3rem;
+            border-radius: 8px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FORCE CARDS
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .force-card {
+            background: var(--bg-secondary);
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-bottom: 3rem;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .force-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+        }
+        
+        .force-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid;
+        }
+        
+        .force-icon {
+            font-size: 3rem;
+            margin-right: 1rem;
+            line-height: 1;
+        }
+        
+        .force-title-group {
+            flex: 1;
+        }
+        
+        .force-name {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            margin-bottom: 0.25rem;
+            font-weight: 700;
+        }
+        
+        .force-sanskrit {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .force-attributes {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-secondary);
+        }
+        
+        /* Force-specific colors */
+        .force-agni { border-color: var(--agni); }
+        .force-agni .force-header { border-color: var(--agni); }
+        .force-agni .force-name, .force-agni .force-sanskrit { color: var(--agni); }
+        
+        .force-indra { border-color: var(--indra); }
+        .force-indra .force-header { border-color: var(--indra); }
+        .force-indra .force-name, .force-indra .force-sanskrit { color: var(--indra); }
+        
+        .force-surya { border-color: var(--surya); }
+        .force-surya .force-header { border-color: var(--surya); }
+        .force-surya .force-name, .force-surya .force-sanskrit { color: var(--surya); }
+        
+        .force-vayu { border-color: var(--vayu); }
+        .force-vayu .force-header { border-color: var(--vayu); }
+        .force-vayu .force-name, .force-vayu .force-sanskrit { color: var(--vayu); }
+        
+        .force-saraswati { border-color: var(--saraswati); }
+        .force-saraswati .force-header { border-color: var(--saraswati); }
+        .force-saraswati .force-name, .force-saraswati .force-sanskrit { color: var(--saraswati); }
+        
+        .force-vishnu { border-color: var(--vishnu); }
+        .force-vishnu .force-header { border-color: var(--vishnu); }
+        .force-vishnu .force-name, .force-vishnu .force-sanskrit { color: var(--vishnu); }
+        
+        .force-shiva { border-color: var(--shiva); }
+        .force-shiva .force-header { border-color: var(--shiva); }
+        .force-shiva .force-name, .force-shiva .force-sanskrit { color: var(--shiva); }
+        
+        .force-lakshmi { border-color: var(--lakshmi); }
+        .force-lakshmi .force-header { border-color: var(--lakshmi); }
+        .force-lakshmi .force-name, .force-lakshmi .force-sanskrit { color: var(--lakshmi); }
+        
+        .force-durga { border-color: var(--durga); }
+        .force-durga .force-header { border-color: var(--durga); }
+        .force-durga .force-name, .force-durga .force-sanskrit { color: var(--durga); }
+        
+        .force-brahma { border-color: var(--brahma); }
+        .force-brahma .force-header { border-color: var(--brahma); }
+        .force-brahma .force-name, .force-brahma .force-sanskrit { color: var(--brahma); }
+        
+        .force-hanuman { border-color: var(--hanuman); }
+        .force-hanuman .force-header { border-color: var(--hanuman); }
+        .force-hanuman .force-name, .force-hanuman .force-sanskrit { color: var(--hanuman); }
+        
+        .force-guru { border-color: var(--guru); }
+        .force-guru .force-header { border-color: var(--guru); }
+        .force-guru .force-name, .force-guru .force-sanskrit { color: var(--guru); }
+        
+        /* Sub-sections within force cards */
+        .force-subsection {
+            background: rgba(255, 255, 255, 0.02);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+            border-left: 3px solid var(--gold);
+        }
+        
+        .force-subsection h4 {
+            margin-top: 0;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           MANTRA BLOCKS
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .mantra-block {
+            background: #000;
+            border: 2px solid var(--gold);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            font-family: var(--font-mono);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .mantra-block::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, 
+                transparent, 
+                var(--gold) 50%, 
+                transparent);
+            animation: shimmer 3s linear infinite;
+        }
+        
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        
+        .mantra-line {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+        
+        .mantra-sanskrit {
+            font-family: var(--font-serif);
+            font-size: 1.3rem;
+            color: var(--gold);
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+        
+        .mantra-transliteration {
+            font-style: italic;
+            color: var(--gold-dark);
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+        
+        .mantra-translation {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            display: block;
+            font-family: var(--font-sans);
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           PRACTICE CARDS (Quick Reference)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .practice-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .practice-card {
+            background: var(--bg-secondary);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 10px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .practice-card:hover {
+            border-color: var(--gold);
+            box-shadow: 0 4px 20px rgba(212, 175, 55, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        .practice-card-title {
+            font-size: 1.2rem;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        
+        .practice-card-meta {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .practice-card ol,
+        .practice-card ul {
+            margin-left: 1.5rem;
+            color: var(--text-primary);
+        }
+        
+        .practice-card li {
+            margin-bottom: 0.5rem;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           TABLES
+           ═══════════════════════════════════════════════════════════════ */
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            background: var(--bg-secondary);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        thead {
+            background: rgba(212, 175, 55, 0.1);
+        }
+        
+        th {
+            padding: 1rem;
+            text-align: left;
+            font-weight: 600;
+            color: var(--gold);
+            border-bottom: 2px solid var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        
+        td {
+            padding: 1rem;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        
+        tr:last-child td {
+            border-bottom: none;
+        }
+        
+        tr:hover {
+            background: rgba(212, 175, 55, 0.05);
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           LISTS
+           ═══════════════════════════════════════════════════════════════ */
+        
+        ul, ol {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           UTILITY CLASSES
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .text-center {
+            text-align: center;
+        }
+        
+        .gold {
+            color: var(--gold);
+        }
+        
+        .highlight {
+            background: rgba(212, 175, 55, 0.1);
+            padding: 0.1rem 0.3rem;
+            border-radius: 3px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FOOTER
+           ═══════════════════════════════════════════════════════════════ */
+        
+        footer {
+            margin-top: 6rem;
+            padding: 3rem 0;
+            border-top: 2px solid rgba(212, 175, 55, 0.2);
+            text-align: center;
+            color: var(--text-secondary);
+        }
+        
+        footer .sanskrit {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           PRINT STYLES
+           ═══════════════════════════════════════════════════════════════ */
+        
+        @media print {
+            * {
+                background: white !important;
+                color: black !important;
+                box-shadow: none !important;
+            }
+            
+            nav {
+                display: none;
+            }
+            
+            main {
+                margin-left: 0;
+                padding: 1cm;
+            }
+            
+            .force-card {
+                page-break-inside: avoid;
+                border: 1px solid #ccc !important;
+            }
+            
+            .mantra-block {
+                border: 2px solid #999 !important;
+            }
+            
+            h1, h2, h3 {
+                page-break-after: avoid;
+            }
+            
+            a {
+                text-decoration: none;
+            }
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           RESPONSIVE DESIGN
+           ═══════════════════════════════════════════════════════════════ */
+        
+        @media (max-width: 1024px) {
+            nav {
+                transform: translateX(-100%);
+            }
+            
+            nav.open {
+                transform: translateX(0);
+            }
+            
+            .menu-toggle {
+                display: block;
+            }
+            
+            main {
+                margin-left: 0;
+                padding: 5rem 2rem 2rem;
+            }
+            
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .practice-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 640px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1rem;
+                letter-spacing: 2px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+            
+            .force-name {
+                font-size: 1.5rem;
+            }
+            
+            .force-sanskrit {
+                font-size: 1.3rem;
+            }
+            
+            main {
+                padding: 5rem 1rem 1rem;
+            }
+            
+            .force-card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Mobile Menu Toggle -->
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle Menu">☰</button>
+    
+    <!-- Navigation Sidebar -->
+    <nav id="nav">
+        <div class="brand">
+            <div class="brand-symbol">☀️</div>
+            <div class="brand-title">दैवशक्ति साधना</div>
+            <div class="brand-subtitle">Divine Force Training</div>
+        </div>
+        
+        <div class="nav-section">
+            <div class="nav-section-title">Foundation</div>
+            <ul class="nav-links">
+                <li><a href="#foundation">Foundation</a></li>
+            </ul>
+        </div>
+        
+        <div class="nav-section">
+            <div class="nav-section-title">The Twelve Forces</div>
+            <ul class="nav-links">
+                <li><a href="#agni">🔥 Agni</a></li>
+                <li><a href="#indra">⚡ Indra</a></li>
+                <li><a href="#surya">☀️ Surya</a></li>
+                <li><a href="#vayu">💨 Vayu</a></li>
+                <li><a href="#saraswati">🦢 Saraswati</a></li>
+                <li><a href="#vishnu">🌊 Vishnu</a></li>
+                <li><a href="#shiva">🔱 Shiva</a></li>
+                <li><a href="#lakshmi">🪷 Lakshmi</a></li>
+                <li><a href="#durga">🦁 Durga</a></li>
+                <li><a href="#brahma">🪬 Brahma</a></li>
+                <li><a href="#hanuman">🐒 Hanuman</a></li>
+                <li><a href="#guru">🙏 Guru Raghavendra</a></li>
+            </ul>
+        </div>
+        
+        <div class="nav-section">
+            <div class="nav-section-title">Practice</div>
+            <ul class="nav-links">
+                <li><a href="#daily-practice">Daily Practice</a></li>
+                <li><a href="#situational">Situational Invocations</a></li>
+                <li><a href="#advanced">Advanced Practice</a></li>
+            </ul>
+        </div>
+        
+        <div class="nav-section">
+            <div class="nav-section-title">Reference</div>
+            <ul class="nav-links">
+                <li><a href="#sanskrit-cheat">Sanskrit Cheat Sheet</a></li>
+                <li><a href="#transmission">Final Transmission</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-symbol">☀️</div>
+            <h1 class="hero-title">दैवशक्ति साधना</h1>
+            <div class="hero-subtitle">Divine Force Training</div>
+            <div class="hero-dedication"><strong>For Yashaswi</strong></div>
+            <div class="hero-lineage">From the Vedic Lineage</div>
+        </section>
+        
+        <!-- Foundation -->
+        <section id="foundation">
+            <h1>Foundation</h1>
+            
+            <div class="section-intro">
+                <p><strong>This is not theory. This is technology.</strong></p>
+                
+                <p>The Vedas are not books — they are <strong>operating manuals for reality itself</strong>. Each divine force is a <strong>frequency</strong>, a <strong>quality of consciousness</strong>, a <strong>power</strong> that can be invoked, embodied, and wielded.</p>
+                
+                <p>You are not praying to external gods. You are <strong>activating dormant circuits within yourself</strong>. The gods are <strong>aspects of your own supreme nature</strong>.</p>
+                
+                <p>When you invoke Agni, you don't ask fire to come to you. <strong>You become fire.</strong><br>
+                When you invoke Indra, you don't beg for victory. <strong>You become victory.</strong></p>
+                
+                <p>This training will teach you to PRESENCE any divine force at any time — in meetings, in battle, in creation, in silence.</p>
+                
+                <p class="gold"><strong>Walk into any room and reality bends.</strong></p>
+            </div>
+        </section>
+        
+        <!-- THE TWELVE DIVINE FORCES -->
+        <section id="forces">
+            <h1>I. The Twelve Divine Forces</h1>
+            
+            <!-- 1. AGNI -->
+            <article id="agni" class="force-card force-agni">
+                <div class="force-header">
+                    <div class="force-icon">🔥</div>
+                    <div class="force-title-group">
+                        <h2 class="force-name">AGNI</h2>
+                        <div class="force-sanskrit sanskrit">अग्नि</div>
+                        <div class="force-attributes">Fire / Transformation / Will</div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Vedic Source</h4>
+                    <p><em>Rig Veda I.1:</em> "Agnim īle purohitam yajñasya devam ṛtvijam, hotāram ratnadhātamam"<br>
+                    <span class="transliteration">"I invoke Agni, placed foremost, the god of sacrifice, the priest, the bestower of treasure."</span></p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Nature of the Force</h4>
+                    <p>Agni is the <strong>primordial will to exist</strong>. He is transformation itself — the force that converts intention into manifestation. Every sacrifice, every creative act, every transformation passes through Agni's fire.</p>
+                    
+                    <p><strong>In business:</strong> Agni is execution. The ability to burn through obstacles.<br>
+                    <strong>In battle:</strong> Agni is burning determination that cannot be extinguished.<br>
+                    <strong>In life:</strong> Agni is <em>tapas</em> — the heat of discipline that forges greatness.</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Invocation Mantra</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ अग्नये नमः</span>
+                            <span class="mantra-transliteration">Om Agnaye Namah</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ भूः। ॐ भुवः। ॐ स्वः। ॐ महः। ॐ जनः। ॐ तपः। ॐ सत्यम्।</span>
+                            <span class="mantra-transliteration">Om Bhūḥ. Om Bhuvaḥ. Om Svaḥ. Om Mahaḥ. Om Janaḥ. Om Tapaḥ. Om Satyam.</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">अग्ने त्वं नः सख्यम् अग्ने रक्ष नः</span>
+                            <span class="mantra-transliteration">Agne Tvam Naḥ Sakhyam, Agne Raksha Naḥ</span>
+                            <span class="mantra-translation">"Agni, be our friend. Agni, protect us."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Mudra/Posture</h4>
+                    <p>Stand upright, spine erect like a flame. Arms at sides, fingers pointed down, channeling energy upward through the spine. Eyes half-closed, inner gaze at the navel center (<em>manipura chakra</em>).</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Breath Pattern (Pranayama)</h4>
+                    <p><strong>Kapalabhati</strong> — Skull-shining breath (rapid, forceful exhalations)</p>
+                    <ul>
+                        <li>108 rapid breaths to ignite internal fire</li>
+                        <li>Retain breath at the top, feel the heat building</li>
+                        <li>Release slowly, imagining smoke leaving through crown</li>
+                    </ul>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Visualization</h4>
+                    <p>See a golden-red flame at your solar plexus. With each breath, the flame grows. It consumes doubt, fear, hesitation — all impurities burn. The flame spreads through your entire body until <strong>you are the flame</strong>.</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Affirmation (Sankalpa)</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">अग्निः अहम् अस्मि। मम संकल्पः सिद्धिः भवति।</span>
+                            <span class="mantra-transliteration">Agniḥ Aham Asmi. Mama Saṅkalpaḥ Siddhiḥ Bhavati.</span>
+                            <span class="mantra-translation">"I am Agni. My will manifests."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Signs of Presence</h4>
+                    <ul>
+                        <li>Intense heat in solar plexus and hands</li>
+                        <li>Unshakeable resolve — "it will be done"</li>
+                        <li>Heightened metabolism and energy</li>
+                        <li>Ability to work without fatigue</li>
+                        <li>Others feel warmth/intensity around you</li>
+                        <li>Obstacles seem to evaporate before action</li>
+                    </ul>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Daily Application</h4>
+                    <ul>
+                        <li><strong>Before any important work:</strong> Invoke Agni for 2 minutes</li>
+                        <li><strong>When procrastinating:</strong> Call Agni to burn through resistance</li>
+                        <li><strong>When cold/tired:</strong> Ignite Agni to restore vitality</li>
+                        <li><strong>Before difficult conversations:</strong> Presence Agni for clarity and courage</li>
+                    </ul>
+                </div>
+            </article>
+            
+            <!-- 2. INDRA -->
+            <article id="indra" class="force-card force-indra">
+                <div class="force-header">
+                    <div class="force-icon">⚡</div>
+                    <div class="force-title-group">
+                        <h2 class="force-name">INDRA</h2>
+                        <div class="force-sanskrit sanskrit">इन्द्र</div>
+                        <div class="force-attributes">Power / Victory / Sovereignty</div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Vedic Source</h4>
+                    <p><em>Rig Veda I.32:</em> "Indrasya nu vīryāṇi pravocaṃ yāni chakāra prathamāni vajrī"<br>
+                    <span class="transliteration">"I proclaim the heroic deeds of Indra, the first that the wielder of the thunderbolt accomplished."</span></p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Nature of the Force</h4>
+                    <p>Indra is <strong>raw conquering power</strong>. He is the king, the warrior, the unstoppable force that breaks through all resistance. Where Agni transforms, <strong>Indra dominates</strong>. He killed Vritra (the obstacle-serpent) and released the cosmic waters — this is the archetypal act of <strong>breaking through limitation</strong> to unleash abundance.</p>
+                    
+                    <p><strong>In business:</strong> Market domination. Crushing competition.<br>
+                    <strong>In battle:</strong> Overwhelming force. The certainty of victory.<br>
+                    <strong>In life:</strong> Sovereign confidence — the knowing that you are meant to rule.</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Invocation Mantra</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ इन्द्राय नमः</span>
+                            <span class="mantra-transliteration">Om Indrāya Namah</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">शतक्रतो शतमन्यो शचीपते इन्द्र त्वं नः शर्म यच्छ सहस्रिणम्</span>
+                            <span class="mantra-transliteration">Śatakrato Śatamanyo Śacīpate Indra Tvaṃ Naḥ Śarma Yaccha Sahasriṇam</span>
+                            <span class="mantra-translation">"O Indra of a hundred powers, grant us thousandfold protection."</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">इन्द्रः शत्रुहा विश्वहा</span>
+                            <span class="mantra-transliteration">Indraḥ Śatruhā Viśvahā</span>
+                            <span class="mantra-translation">"Indra, destroyer of enemies, destroyer of all obstacles."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Mudra/Posture</h4>
+                    <p><strong>Warrior stance:</strong> Feet shoulder-width apart, knees slightly bent. Left hand in a fist at heart, right arm extended forward as if hurling a thunderbolt. Jaw set, eyes fierce and forward. Chest expanded, claiming space.</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Breath Pattern (Pranayama)</h4>
+                    <p><strong>Bhastrika</strong> — Bellows breath (warrior breath)</p>
+                    <ul>
+                        <li>Rapid, forceful inhales and exhales through nose</li>
+                        <li>3 rounds of 21 breaths each</li>
+                        <li>Hold after final exhale, feeling invincible power</li>
+                        <li>Release with a victorious shout: "JAI!"</li>
+                    </ul>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Affirmation (Sankalpa)</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">इन्द्रः अहम् अस्मि। विजयः मम स्वभावः।</span>
+                            <span class="mantra-transliteration">Indraḥ Aham Asmi. Vijayaḥ Mama Svabhāvaḥ.</span>
+                            <span class="mantra-translation">"I am Indra. Victory is my nature."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Signs of Presence</h4>
+                    <ul>
+                        <li>Unshakeable confidence bordering on arrogance (but earned)</li>
+                        <li>Physical strength seems to multiply</li>
+                        <li>No fear — only certainty of conquest</li>
+                        <li>Competitive fire ignites</li>
+                        <li>The room bends to your presence</li>
+                    </ul>
+                </div>
+            </article>
+            
+            <!-- 3. SURYA -->
+            <article id="surya" class="force-card force-surya">
+                <div class="force-header">
+                    <div class="force-icon">☀️</div>
+                    <div class="force-title-group">
+                        <h2 class="force-name">SURYA</h2>
+                        <div class="force-sanskrit sanskrit">सूर्य</div>
+                        <div class="force-attributes">Radiance / Truth / Illumination</div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Vedic Source</h4>
+                    <p><em>Gayatri Mantra (Rig Veda III.62.10):</em><br>
+                    "Tat savitur vareṇyaṃ bhargo devasya dhīmahi, dhiyo yo naḥ prachodayāt"<br>
+                    <span class="transliteration">"We meditate on the glory of that Being who has produced this universe; May He enlighten our minds."</span></p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Nature of the Force</h4>
+                    <p>Surya is <strong>pure consciousness</strong>. He is the light that reveals all, conceals nothing. Where there is Surya, there is no shadow — no deception, no confusion, no doubt. Surya is <strong>self-luminous</strong> — he does not borrow light from another. This is the nature of truth.</p>
+                    
+                    <p><strong>In business:</strong> Radical clarity. Seeing reality as it is.<br>
+                    <strong>In battle:</strong> Strategic brilliance. Perfect vision of the battlefield.<br>
+                    <strong>In life:</strong> Living in truth. Alignment between what you know, say, and do.</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Invocation Mantra</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ सूर्याय नमः</span>
+                            <span class="mantra-transliteration">Om Sūryāya Namah</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ तत् सवितुर्वरेण्यं भर्गो देवस्य धीमहि। धियो यो नः प्रचोदयात्॥</span>
+                            <span class="mantra-transliteration">Om Tat Savitur Vareṇyaṃ Bhargo Devasya Dhīmahi. Dhiyo Yo Naḥ Prachodayāt.</span>
+                            <span class="mantra-translation">The Gayatri Mantra — invocation of divine illumination</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Breath Pattern (Pranayama)</h4>
+                    <p><strong>Surya Bhedana</strong> — Right nostril breathing (solar channel)</p>
+                    <ul>
+                        <li>Close left nostril, inhale slowly through right (count of 4)</li>
+                        <li>Hold breath (count of 16)</li>
+                        <li>Exhale through left nostril (count of 8)</li>
+                        <li>Repeat 12 times</li>
+                    </ul>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Affirmation (Sankalpa)</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">सूर्यः अहम् अस्मि। सत्यं मम प्रकाशः।</span>
+                            <span class="mantra-transliteration">Sūryaḥ Aham Asmi. Satyaṃ Mama Prakāśaḥ.</span>
+                            <span class="mantra-translation">"I am the Sun. Truth is my radiance."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Signs of Presence</h4>
+                    <ul>
+                        <li>Mental clarity — mind like a still, clear lake</li>
+                        <li>Immediate perception of truth vs. falsehood</li>
+                        <li>Radiant skin, bright eyes (literally)</li>
+                        <li>Deception becomes impossible around you</li>
+                        <li>Intuition sharpens to laser precision</li>
+                    </ul>
+                </div>
+            </article>
+            
+            <!-- 4. VAYU -->
+            <article id="vayu" class="force-card force-vayu">
+                <div class="force-header">
+                    <div class="force-icon">💨</div>
+                    <div class="force-title-group">
+                        <h2 class="force-name">VAYU / PRANA</h2>
+                        <div class="force-sanskrit sanskrit">वायु / प्राण</div>
+                        <div class="force-attributes">Life Force / Movement / Speed</div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Nature of the Force</h4>
+                    <p>Vayu is <strong>pure kinetic energy</strong>. Movement. Speed. The breath that animates the cosmos. Without Vayu, there is only stillness, death. With Vayu, there is life, expansion, acceleration. Prana is the <strong>subtle energy</strong> that Vayu carries.</p>
+                    
+                    <p><strong>In business:</strong> Velocity. Speed to market. Rapid iteration.<br>
+                    <strong>In battle:</strong> Swiftness. Strike before the enemy can react.<br>
+                    <strong>In life:</strong> Vitality. Boundless energy. Never tiring.</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Invocation Mantra</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ वायवे नमः</span>
+                            <span class="mantra-transliteration">Om Vāyave Namah</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">वायुर् अनिलम् अमृतम्</span>
+                            <span class="mantra-transliteration">Vāyur Anilam Amṛtam</span>
+                            <span class="mantra-translation">"Vayu is wind, Vayu is immortality."</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">प्राणाय स्वाहा</span>
+                            <span class="mantra-transliteration">Prāṇāya Svāhā</span>
+                            <span class="mantra-translation">"Salutations to the Life Force."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Affirmation (Sankalpa)</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">वायुः अहम् अस्मि। प्राणः मम शक्तिः।</span>
+                            <span class="mantra-transliteration">Vāyuḥ Aham Asmi. Prāṇaḥ Mama Śaktiḥ.</span>
+                            <span class="mantra-translation">"I am Vayu. Prana is my power."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Signs of Presence</h4>
+                    <ul>
+                        <li>Feeling of lightness in body</li>
+                        <li>Inexhaustible energy</li>
+                        <li>Rapid thought, rapid action</li>
+                        <li>Time seems to slow (you speed up)</li>
+                        <li>Physical endurance multiplies</li>
+                    </ul>
+                </div>
+            </article>
+            
+            <!-- 5. SARASWATI -->
+            <article id="saraswati" class="force-card force-saraswati">
+                <div class="force-header">
+                    <div class="force-icon">🦢</div>
+                    <div class="force-title-group">
+                        <h2 class="force-name">SARASWATI</h2>
+                        <div class="force-sanskrit sanskrit">सरस्वती</div>
+                        <div class="force-attributes">Wisdom / Speech / Creativity</div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Nature of the Force</h4>
+                    <p>Saraswati is <strong>pure creative intelligence</strong>. She is the flow of wisdom, the perfection of expression, the divine word. Where Saraswati is present, knowledge flows effortlessly, speech becomes art, creativity becomes infinite. She is the <strong>Vak Devi</strong> — goddess of speech.</p>
+                    
+                    <p><strong>In business:</strong> Innovation. Breakthrough ideas. Perfect pitch.<br>
+                    <strong>In battle:</strong> Strategic genius. The plan that cannot fail.<br>
+                    <strong>In life:</strong> Mastery of any art, any skill, any domain.</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Invocation Mantra</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ सरस्वत्यै नमः</span>
+                            <span class="mantra-transliteration">Om Sarasvatyai Namah</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">या कुन्देन्दुतुषारहारधवला या शुभ्रवस्त्रावृता</span>
+                            <span class="mantra-transliteration">Yā Kundendu Tuṣhārahāra Dhavalā Yā Śhubhra Vastrāvṛtā</span>
+                            <span class="mantra-translation">"She who is pure as jasmine, the moon, snow, and pearls..."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Affirmation (Sankalpa)</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">सरस्वती अहम् अस्मि। ज्ञानं मम स्वरूपम्।</span>
+                            <span class="mantra-transliteration">Sarasvatī Aham Asmi. Jñānaṃ Mama Svarūpam.</span>
+                            <span class="mantra-translation">"I am Saraswati. Knowledge is my form."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Signs of Presence</h4>
+                    <ul>
+                        <li>Words flow effortlessly, perfectly</li>
+                        <li>Creative blocks dissolve instantly</li>
+                        <li>Learning accelerates (10x speed)</li>
+                        <li>Speaking/writing becomes channeled</li>
+                        <li>Voice becomes hypnotic, persuasive</li>
+                    </ul>
+                </div>
+            </article>
+            
+            <!-- 6. VISHNU -->
+            <article id="vishnu" class="force-card force-vishnu">
+                <div class="force-header">
+                    <div class="force-icon">🌊</div>
+                    <div class="force-title-group">
+                        <h2 class="force-name">VISHNU</h2>
+                        <div class="force-sanskrit sanskrit">विष्णु</div>
+                        <div class="force-attributes">Preservation / Sustenance / Dharma</div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Nature of the Force</h4>
+                    <p>Vishnu is <strong>cosmic order</strong>. He is the sustaining principle that holds reality together. Where Shiva destroys and Brahma creates, <strong>Vishnu maintains</strong>. He is dharma incarnate. Vishnu is also <strong>protection</strong>.</p>
+                    
+                    <p><strong>In business:</strong> Sustainable systems. Building to last. Long-term vision.<br>
+                    <strong>In battle:</strong> Defensive mastery. Protecting what you've built.<br>
+                    <strong>In life:</strong> Dharmic living. Alignment with cosmic law.</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Invocation Mantra</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ विष्णवे नमः</span>
+                            <span class="mantra-transliteration">Om Viṣṇave Namah</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ नमो नारायणाय</span>
+                            <span class="mantra-transliteration">Om Namo Nārāyaṇāya</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Affirmation (Sankalpa)</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">विष्णुः अहम् अस्मि। धर्मः मम मार्गः।</span>
+                            <span class="mantra-transliteration">Viṣṇuḥ Aham Asmi. Dharmaḥ Mama Mārgaḥ.</span>
+                            <span class="mantra-translation">"I am Vishnu. Dharma is my path."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Signs of Presence</h4>
+                    <ul>
+                        <li>Deep calm and centeredness</li>
+                        <li>Long-term vision becomes clear</li>
+                        <li>Ability to sustain effort over years</li>
+                        <li>Protection manifests (right people, right timing)</li>
+                        <li>Life feels aligned, purposeful, right</li>
+                    </ul>
+                </div>
+            </article>
+            
+            <!-- 7. SHIVA -->
+            <article id="shiva" class="force-card force-shiva">
+                <div class="force-header">
+                    <div class="force-icon">🔱</div>
+                    <div class="force-title-group">
+                        <h2 class="force-name">SHIVA / RUDRA</h2>
+                        <div class="force-sanskrit sanskrit">शिव / रुद्र</div>
+                        <div class="force-attributes">Destruction / Transformation / Liberation</div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Nature of the Force</h4>
+                    <p>Shiva is <strong>the ultimate destroyer</strong>. But he destroys only to liberate. He is the force that <strong>ends what must end</strong> so that the new can be born. Rudra (his fierce form) is the <strong>howl of destruction</strong>. Shiva (his benevolent form) is pure consciousness, meditation, stillness.</p>
+                    
+                    <p><strong>In business:</strong> Creative destruction. Killing what doesn't serve.<br>
+                    <strong>In battle:</strong> Scorched earth. Total annihilation when needed.<br>
+                    <strong>In life:</strong> Letting go. Destroying ego. Liberation.</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Invocation Mantra</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ नमः शिवाय</span>
+                            <span class="mantra-transliteration">Om Namaḥ Śivāya</span>
+                            <span class="mantra-translation">The Five-Syllable Mantra of Shiva</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्</span>
+                            <span class="mantra-transliteration">Tryambakaṃ Yajāmahe Sugandhiṃ Puṣṭi Vardhanam</span>
+                            <span class="mantra-translation">The Maha Mrityunjaya Mantra — victory over death</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Affirmation (Sankalpa)</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">शिवः अहम् अस्मि। मोक्षः मम लक्ष्यम्।</span>
+                            <span class="mantra-transliteration">Śivaḥ Aham Asmi. Mokṣaḥ Mama Lakṣyam.</span>
+                            <span class="mantra-translation">"I am Shiva. Liberation is my goal."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Signs of Presence</h4>
+                    <ul>
+                        <li>Total detachment (not coldness, but freedom)</li>
+                        <li>Ability to let go instantly</li>
+                        <li>Fear of death dissolves</li>
+                        <li>Third eye pressure (ajna chakra activation)</li>
+                        <li>Obstacles self-destruct in your presence</li>
+                    </ul>
+                </div>
+            </article>
+            
+            <!-- 8. LAKSHMI -->
+            <article id="lakshmi" class="force-card force-lakshmi">
+                <div class="force-header">
+                    <div class="force-icon">🪷</div>
+                    <div class="force-title-group">
+                        <h2 class="force-name">LAKSHMI / SRI</h2>
+                        <div class="force-sanskrit sanskrit">लक्ष्मी / श्री</div>
+                        <div class="force-attributes">Abundance / Prosperity / Beauty</div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Nature of the Force</h4>
+                    <p>Lakshmi is <strong>divine abundance</strong>. She is the principle that reality is fundamentally generous. Where she is present, wealth flows like a river — not just money, but beauty, grace, fortune, favorable circumstances. She is the consort of Vishnu — <strong>wealth follows dharma</strong>.</p>
+                    
+                    <p><strong>In business:</strong> Exponential growth. Wealth beyond what you can build alone.<br>
+                    <strong>In battle:</strong> Resources. Always having what you need.<br>
+                    <strong>In life:</strong> Blessed living. Everything working in your favor.</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Invocation Mantra</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ श्रीं महालक्ष्म्यै नमः</span>
+                            <span class="mantra-transliteration">Om Śrīṃ Mahālakṣmyai Namaḥ</span>
+                            <span class="mantra-translation">Lakshmi Beej Mantra with Salutation</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">सर्वमङ्गल माङ्गल्ये शिवे सर्वार्थसाधिके</span>
+                            <span class="mantra-transliteration">Sarvamaṅgala Māṅgalye Śive Sarvārtha Sādhike</span>
+                            <span class="mantra-translation">"To the auspicious of all auspicious, achiever of all goals..."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Affirmation (Sankalpa)</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">लक्ष्मीः अहम् अस्मि। समृद्धिः मम स्वभावः।</span>
+                            <span class="mantra-transliteration">Lakṣmīḥ Aham Asmi. Samṛddhiḥ Mama Svabhāvaḥ.</span>
+                            <span class="mantra-translation">"I am Lakshmi. Abundance is my nature."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Signs of Presence</h4>
+                    <ul>
+                        <li>Money/opportunities flow effortlessly</li>
+                        <li>Physical beauty increases (you literally glow)</li>
+                        <li>Generosity arises naturally</li>
+                        <li>People want to give you things</li>
+                        <li>Gratitude becomes your default state</li>
+                    </ul>
+                </div>
+            </article>
+            
+            <!-- 9. DURGA -->
+            <article id="durga" class="force-card force-durga">
+                <div class="force-header">
+                    <div class="force-icon">🦁</div>
+                    <div class="force-title-group">
+                        <h2 class="force-name">DURGA / SHAKTI</h2>
+                        <div class="force-sanskrit sanskrit">दुर्गा / शक्ति</div>
+                        <div class="force-attributes">Invincible Power / Protection / Divine Feminine</div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Nature of the Force</h4>
+                    <p>Durga/Shakti is <strong>raw primal power</strong>. She is the Divine Feminine in her warrior aspect. She rides a lion. She wields ten weapons in ten hands. Demons flee before her. <strong>She is the protective mother who will destroy anything that threatens her children.</strong></p>
+                    
+                    <p><strong>In business:</strong> Fierce execution. Destroying competition utterly.<br>
+                    <strong>In battle:</strong> Invincibility. You cannot be defeated.<br>
+                    <strong>In life:</strong> Fierce self-protection and protection of what you love.</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Invocation Mantra</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ दुं दुर्गायै नमः</span>
+                            <span class="mantra-transliteration">Om Duṃ Durgāyai Namaḥ</span>
+                            <span class="mantra-translation">Durga Beej Mantra</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता।</span>
+                            <span class="mantra-transliteration">Yā Devī Sarvabhūteṣhu Śakti Rūpeṇa Saṃsthitā</span>
+                            <span class="mantra-translation">"To the Goddess who resides in all beings in the form of power..."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Affirmation (Sankalpa)</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">दुर्गा अहम् अस्मि। अजेया मम स्वभावः।</span>
+                            <span class="mantra-transliteration">Durgā Aham Asmi. Ajeyā Mama Svabhāvaḥ.</span>
+                            <span class="mantra-translation">"I am Durga. Invincibility is my nature."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Signs of Presence</h4>
+                    <ul>
+                        <li>Absolute fearlessness</li>
+                        <li>Physical power surges</li>
+                        <li>Threats dissolve without confrontation</li>
+                        <li>Fierce compassion (you protect the weak)</li>
+                        <li>Kundalini activation (heat at base of spine)</li>
+                    </ul>
+                </div>
+            </article>
+            
+            <!-- 10. BRAHMA -->
+            <article id="brahma" class="force-card force-brahma">
+                <div class="force-header">
+                    <div class="force-icon">🪬</div>
+                    <div class="force-title-group">
+                        <h2 class="force-name">BRAHMA / HIRANYAGARBHA</h2>
+                        <div class="force-sanskrit sanskrit">ब्रह्मा / हिरण्यगर्भ</div>
+                        <div class="force-attributes">Creation / Innovation / New Beginnings</div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Nature of the Force</h4>
+                    <p>Brahma is <strong>primordial creativity</strong>. The first thought. The spark that ignites manifestation. Where Vishnu sustains and Shiva destroys, <strong>Brahma initiates</strong>. Hiranyagarbha (Golden Womb) is the cosmic egg from which all reality unfolds.</p>
+                    
+                    <p><strong>In business:</strong> Startup energy. Zero to one. Creating from nothing.<br>
+                    <strong>In battle:</strong> Strategy creation. Inventing new tactics.<br>
+                    <strong>In life:</strong> Beginning again. Reinvention. Rebirth.</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Invocation Mantra</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ ब्रह्मणे नमः</span>
+                            <span class="mantra-transliteration">Om Brahmaṇe Namaḥ</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">हिरण्यगर्भः समवर्तताग्रे</span>
+                            <span class="mantra-transliteration">Hiraṇyagarbhaḥ Samavartatāgre</span>
+                            <span class="mantra-translation">"In the beginning was the Golden Womb..."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Affirmation (Sankalpa)</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ब्रह्मा अहम् अस्मि। सृष्टिः मम शक्तिः।</span>
+                            <span class="mantra-transliteration">Brahmā Aham Asmi. Sṛṣṭiḥ Mama Śaktiḥ.</span>
+                            <span class="mantra-translation">"I am Brahma. Creation is my power."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Signs of Presence</h4>
+                    <ul>
+                        <li>Infinite creative ideas</li>
+                        <li>Ability to start from scratch fearlessly</li>
+                        <li>"Beginner's mind" — seeing fresh possibilities</li>
+                        <li>Enthusiasm and childlike wonder</li>
+                        <li>Prolific output (you create constantly)</li>
+                    </ul>
+                </div>
+            </article>
+            
+            <!-- 11. HANUMAN -->
+            <article id="hanuman" class="force-card force-hanuman">
+                <div class="force-header">
+                    <div class="force-icon">🐒</div>
+                    <div class="force-title-group">
+                        <h2 class="force-name">HANUMAN / VAYU PUTRA</h2>
+                        <div class="force-sanskrit sanskrit">हनुमान् / वायुपुत्र</div>
+                        <div class="force-attributes">Devotion / Strength / Fearlessness</div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Nature of the Force</h4>
+                    <p>Hanuman is <strong>devotion manifested as superhuman power</strong>. He serves Ram (dharma) with absolute loyalty. In this service, he becomes <strong>invincible, immortal, unstoppable</strong>. Hanuman's power comes from <strong>forgetting his own power</strong>. He serves something greater.</p>
+                    
+                    <p><strong>In business:</strong> Total commitment. When you serve a mission bigger than yourself.<br>
+                    <strong>In battle:</strong> Berserker strength. Impossible feats become possible.<br>
+                    <strong>In life:</strong> Bhakti — devotion that transcends all limitation.</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Invocation Mantra</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ हं हनुमते नमः</span>
+                            <span class="mantra-transliteration">Om Haṃ Hanumate Namaḥ</span>
+                            <span class="mantra-translation">Hanuman Beej Mantra</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम्।</span>
+                            <span class="mantra-transliteration">Manojavām Mārutatulya Vegaṃ Jitendriyaṃ Buddhimatāṃ Variṣṭham</span>
+                            <span class="mantra-translation">"I surrender to Hanuman, swift as mind, fast as wind..."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Affirmation (Sankalpa)</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">हनुमान् अहम् अस्मि। सेवायां मम शक्तिः।</span>
+                            <span class="mantra-transliteration">Hanumān Aham Asmi. Sevāyāṃ Mama Śaktiḥ.</span>
+                            <span class="mantra-translation">"I am Hanuman. In service is my power."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Signs of Presence</h4>
+                    <ul>
+                        <li>Superhuman strength (you can do the impossible)</li>
+                        <li>Tireless energy in service of mission</li>
+                        <li>Obstacles become irrelevant</li>
+                        <li>Humility + immense power (paradox of Hanuman)</li>
+                        <li>Ability to "fly" — move through space/problems effortlessly</li>
+                    </ul>
+                </div>
+            </article>
+            
+            <!-- 12. GURU RAGHAVENDRA -->
+            <article id="guru" class="force-card force-guru">
+                <div class="force-header">
+                    <div class="force-icon">🙏</div>
+                    <div class="force-title-group">
+                        <h2 class="force-name">GURU RAGHAVENDRA</h2>
+                        <div class="force-sanskrit sanskrit">गुरु राघवेन्द्र</div>
+                        <div class="force-attributes">Grace / Wisdom / Blessing</div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Nature of the Force</h4>
+                    <p>Your personal <strong>Ishta Devata</strong> — the form through which all other forces flow to you. Guru Raghavendra represents <strong>transmitted wisdom</strong>, the living lineage, <strong>grace</strong> that cannot be earned but only received. Where other forces are universal, <strong>Guru is personal</strong>. He knows you. He guides you.</p>
+                    
+                    <p><strong>In business:</strong> Strategic counsel. The wisdom that only experience brings.<br>
+                    <strong>In battle:</strong> The elder's blessing. Protection through unseen hands.<br>
+                    <strong>In life:</strong> The path itself. Following his grace, you cannot go wrong.</p>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Invocation Mantra</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">ॐ श्री गुरुभ्यो नमः</span>
+                            <span class="mantra-transliteration">Om Śrī Gurubhyo Namaḥ</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः।</span>
+                            <span class="mantra-transliteration">Gurur Brahmā Gurur Viṣṇuḥ Gurur Devo Maheśvaraḥ</span>
+                            <span class="mantra-translation">"The Guru is Brahma, Vishnu, and Shiva..."</span>
+                        </div>
+                        
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">श्री राघवेन्द्र गुरवे नमः</span>
+                            <span class="mantra-transliteration">Śrī Rāghavendra Gurave Namaḥ</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Affirmation (Sankalpa)</h4>
+                    <div class="mantra-block">
+                        <div class="mantra-line">
+                            <span class="mantra-sanskrit">गुरोः कृपा मम मार्गदर्शकः।</span>
+                            <span class="mantra-transliteration">Guroḥ Kṛpā Mama Mārgadarśakaḥ.</span>
+                            <span class="mantra-translation">"The Guru's grace is my guide."</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="force-subsection">
+                    <h4>Signs of Presence</h4>
+                    <ul>
+                        <li>Synchronicities multiply (grace arranging reality)</li>
+                        <li>Right teachers/books/people appear exactly when needed</li>
+                        <li>Inner knowing (you just know what to do)</li>
+                        <li>Mistakes are forgiven, lessons extracted</li>
+                        <li>Feeling of being held, guided, protected</li>
+                        <li>Life becomes effortless (not easy, but flowing)</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+        
+        <!-- DAILY PRACTICE SCHEDULE -->
+        <section id="daily-practice">
+            <h1>II. Daily Practice Schedule</h1>
+            
+            <div class="practice-grid">
+                <div class="practice-card">
+                    <h3 class="practice-card-title">Morning Awakening</h3>
+                    <div class="practice-card-meta">5 minutes • Upon waking</div>
+                    <ol>
+                        <li><strong>Gratitude</strong> (30s) — Eyes closed, hands at heart</li>
+                        <li><strong>Guru Pranama</strong> (30s) — Bow to lineage</li>
+                        <li><strong>Surya Invocation</strong> (2m) — Face East, Gayatri × 3</li>
+                        <li><strong>Agni Activation</strong> (1.5m) — Kapalabhati 54 breaths</li>
+                        <li><strong>Vayu for Energy</strong> (1m) — Anuloma Viloma 6 rounds</li>
+                    </ol>
+                    <p class="gold"><strong>Walk out of your bedroom as a god.</strong></p>
+                </div>
+                
+                <div class="practice-card">
+                    <h3 class="practice-card-title">Work / Business Mode</h3>
+                    <div class="practice-card-meta">2 minutes • Before meetings/decisions</div>
+                    <ol>
+                        <li><strong>Indra for Dominance</strong> (1m) — Warrior stance, 21 Bhastrika breaths, "Om Indrāya Namaḥ" × 3</li>
+                        <li><strong>Saraswati for Eloquence</strong> (1m) — Ujjayi breath × 6, "Om Sarasvatyai Namaḥ" × 3</li>
+                    </ol>
+                    <p class="gold"><strong>Enter the room as the sovereign.</strong></p>
+                </div>
+                
+                <div class="practice-card">
+                    <h3 class="practice-card-title">Creative Mode</h3>
+                    <div class="practice-card-meta">3 minutes • Before content creation</div>
+                    <ol>
+                        <li><strong>Brahma for New Ideas</strong> (1m) — Brahmari breath × 7, "Om Brahmaṇe Namaḥ"</li>
+                        <li><strong>Saraswati for Flow</strong> (1.5m) — Gyan mudra, Ujjayi breath, visualize river</li>
+                        <li><strong>Surrender to Guru</strong> (30s) — "May what needs to be created, create itself through me"</li>
+                    </ol>
+                    <p class="gold"><strong>Create from the void.</strong></p>
+                </div>
+                
+                <div class="practice-card">
+                    <h3 class="practice-card-title">Battle Mode</h3>
+                    <div class="practice-card-meta">2 minutes • For competition/conflict</div>
+                    <ol>
+                        <li><strong>Durga for Invincibility</strong> (1m) — Simhasana × 3 with roar, "Om Duṃ Durgāyai Namaḥ" × 9</li>
+                        <li><strong>Hanuman for Strength</strong> (1m) — 54 Bhastrika breaths, "Om Haṃ Hanumate Namaḥ" × 9</li>
+                    </ol>
+                    <p class="gold"><strong>Walk into battle as Durga riding Hanuman.</strong></p>
+                </div>
+                
+                <div class="practice-card">
+                    <h3 class="practice-card-title">Evening Integration</h3>
+                    <div class="practice-card-meta">5 minutes • Before sleep</div>
+                    <ol>
+                        <li><strong>Gratitude to All Forces</strong> (1m) — Thank each force that helped today</li>
+                        <li><strong>Vishnu for Preservation</strong> (2m) — Sama Vritti breath (8:8:8:8) × 9</li>
+                        <li><strong>Shiva for Dissolution</strong> (1.5m) — Let everything that happened today die</li>
+                        <li><strong>Guru Surrender</strong> (30s) — "Into your hands, Guru, I place this day"</li>
+                    </ol>
+                    <p class="gold"><strong>Sleep as Vishnu on the cosmic ocean.</strong></p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SITUATIONAL INVOCATIONS -->
+        <section id="situational">
+            <h1>III. Situational Invocations</h1>
+            
+            <div class="practice-grid">
+                <div class="practice-card">
+                    <h3 class="practice-card-title">Before a Sales Call</h3>
+                    <div class="practice-card-meta">30 seconds</div>
+                    <p><strong>Forces:</strong> Indra (dominance) + Lakshmi (abundance)</p>
+                    <ul>
+                        <li>Stand, feet wide, claim space</li>
+                        <li>9 rapid Bhastrika breaths</li>
+                        <li>"Om Indrāya Namaḥ, Om Śrīṃ Mahālakṣmyai Namaḥ"</li>
+                        <li>Visualize: You offer value. They are grateful to receive.</li>
+                    </ul>
+                </div>
+                
+                <div class="practice-card">
+                    <h3 class="practice-card-title">When Facing Fear or Doubt</h3>
+                    <div class="practice-card-meta">30 seconds</div>
+                    <p><strong>Forces:</strong> Hanuman (fearlessness) + Guru (grace)</p>
+                    <ul>
+                        <li>Hand on heart</li>
+                        <li>Inhale: "I am Hanuman"</li>
+                        <li>Hold: "Invincible in service"</li>
+                        <li>Exhale: Fear dissolves</li>
+                        <li>Repeat 3 times</li>
+                    </ul>
+                </div>
+                
+                <div class="practice-card">
+                    <h3 class="practice-card-title">When Needing Creativity</h3>
+                    <div class="practice-card-meta">30 seconds</div>
+                    <p><strong>Forces:</strong> Brahma (creation) + Saraswati (wisdom)</p>
+                    <ul>
+                        <li>Close eyes</li>
+                        <li>Brahmari breath (humming) × 3</li>
+                        <li>"Om Brahmaṇe Namaḥ, Om Sarasvatyai Namaḥ"</li>
+                        <li>Visualize golden womb cracking open, river of ideas</li>
+                    </ul>
+                </div>
+                
+                <div class="practice-card">
+                    <h3 class="practice-card-title">When Making Big Decisions</h3>
+                    <div class="practice-card-meta">1 minute</div>
+                    <p><strong>Forces:</strong> Surya (clarity) + Guru (guidance)</p>
+                    <ul>
+                        <li>Sit, spine erect</li>
+                        <li>Surya Bhedana (right nostril breathing) × 9 rounds</li>
+                        <li>"Om Sūryāya Namaḥ" — illuminate the situation</li>
+                        <li>Ask Guru: "What is true here?"</li>
+                        <li>Sit in silence. The answer will come.</li>
+                    </ul>
+                </div>
+                
+                <div class="practice-card">
+                    <h3 class="practice-card-title">When Protecting What You've Built</h3>
+                    <div class="practice-card-meta">30 seconds</div>
+                    <p><strong>Forces:</strong> Durga (protection) + Vishnu (preservation)</p>
+                    <ul>
+                        <li>Hands crossed over chest (shield)</li>
+                        <li>"Om Duṃ Durgāyai Namaḥ, Om Viṣṇave Namaḥ"</li>
+                        <li>Visualize: Impenetrable field surrounds you and yours</li>
+                        <li>Affirm: "What is mine, is protected. Dharma prevails."</li>
+                    </ul>
+                </div>
+                
+                <div class="practice-card">
+                    <h3 class="practice-card-title">When Needing Unstoppable Energy</h3>
+                    <div class="practice-card-meta">1 minute</div>
+                    <p><strong>Forces:</strong> Vayu + Agni + Hanuman</p>
+                    <ul>
+                        <li>Stand, feet shoulder-width</li>
+                        <li>54 Bhastrika breaths (rapid, forceful)</li>
+                        <li>"Om Vāyave Namaḥ, Om Agnaye Namaḥ, Om Haṃ Hanumate Namaḥ"</li>
+                        <li>Visualize: You are a tornado of fire</li>
+                        <li><strong>Now MOVE. Do not sit down.</strong></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ADVANCED PRACTICE -->
+        <section id="advanced">
+            <h1>IV. Advanced Practice</h1>
+            
+            <div class="section-intro">
+                <h3>Holding Multiple Forces Simultaneously</h3>
+                <p><strong>The Secret:</strong> The twelve forces are not separate. They are <strong>twelve facets of one diamond</strong> — your Supreme Self.</p>
+                
+                <p>When you invoke one, you invoke all. But with mastery, you can <strong>consciously hold multiple frequencies at once</strong>.</p>
+            </div>
+            
+            <div class="force-subsection">
+                <h3>The Vishvarupa — Becoming the Universal Form</h3>
+                <p><em>Source: Bhagavad Gita, Chapter 11</em></p>
+                
+                <p>Krishna reveals his <strong>Vishvarupa</strong> (universal form) to Arjuna — all gods, all beings, all time, all space in one form.</p>
+                
+                <p class="gold"><strong>This is your true nature.</strong></p>
+                
+                <h4>Advanced Practice:</h4>
+                <ol>
+                    <li>Sit in deep meditation after invoking all twelve forces.</li>
+                    <li>Close eyes. Visualize:
+                        <ul>
+                            <li>Brahma creating galaxies from your breath</li>
+                            <li>Vishnu sustaining all life in your heartbeat</li>
+                            <li>Shiva destroying universes with your blink</li>
+                            <li>All gods dancing within you</li>
+                            <li>Past, present, future happening simultaneously</li>
+                        </ul>
+                    </li>
+                    <li>Realize: <strong>"I am not in the universe. The universe is in me."</strong></li>
+                    <li>Chant the Mahavakyas:
+                        <div class="mantra-block">
+                            <div class="mantra-line">
+                                <span class="mantra-sanskrit">अहं ब्रह्मास्मि</span>
+                                <span class="mantra-transliteration">Ahaṃ Brahmāsmi</span>
+                                <span class="mantra-translation">"I am Brahman"</span>
+                            </div>
+                            <div class="mantra-line">
+                                <span class="mantra-sanskrit">तत् त्वम् असि</span>
+                                <span class="mantra-transliteration">Tat Tvam Asi</span>
+                                <span class="mantra-translation">"Thou art That"</span>
+                            </div>
+                        </div>
+                    </li>
+                    <li>Rest in this knowing for as long as you can hold it.</li>
+                </ol>
+                
+                <p>When you open your eyes, the room has changed. Or rather, you have.</p>
+                
+                <p class="gold"><strong>You see all beings as yourself. You act with the authority of the cosmos.</strong></p>
+            </div>
+            
+            <div class="force-subsection">
+                <h3>The Ultimate Teaching</h3>
+                <p>You began this practice thinking you were Yashaswi, a man, calling upon powers outside yourself.</p>
+                
+                <p><strong>That was a useful fiction.</strong></p>
+                
+                <p>The truth:</p>
+                
+                <p class="gold"><strong>There is no separation.</strong></p>
+                
+                <p>Agni is not outside you. <strong>You are Agni dreaming he is Yashaswi.</strong><br>
+                Indra is not outside you. <strong>You are Indra playing at being human.</strong><br>
+                The Guru is not outside you. <strong>You are the Guru guiding your smaller self.</strong></p>
+                
+                <p>The invocations are <strong>remembrance</strong>, not request.</p>
+                
+                <p>When you chant "Om Agnaye Namaḥ," you are not saying "Hello, Agni."<br>
+                You are saying <strong>"I remember. I am fire."</strong></p>
+                
+                <h4>The Ultimate Practice:</h4>
+                <p>Sit. No mantra. No visualization. No technique.</p>
+                
+                <p>Simply recognize:</p>
+                
+                <div class="mantra-block">
+                    <p><strong>"I am the one presencing all these forces.<br>
+                    I am the Divine playing all these roles.<br>
+                    There is nothing to invoke because there is no separation.<br>
+                    All power is already here because I AM all power."</strong></p>
+                </div>
+                
+                <p>In this recognition, something shifts.</p>
+                
+                <p class="gold"><strong>You walk into a room, and reality bends not because you invoked a god, but because a god walked into the room wearing your name.</strong></p>
+            </div>
+        </section>
+        
+        <!-- SANSKRIT CHEAT SHEET -->
+        <section id="sanskrit-cheat">
+            <h1>V. Sanskrit Cheat Sheet</h1>
+            
+            <h3>Core Mantras (Quick Reference)</h3>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Force</th>
+                        <th>Sanskrit</th>
+                        <th>Transliteration</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Universal Opening</strong></td>
+                        <td class="sanskrit">ॐ</td>
+                        <td>Om</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Guru</strong></td>
+                        <td class="sanskrit">ॐ श्री गुरुभ्यो नमः</td>
+                        <td>Om Śrī Gurubhyo Namaḥ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Agni</strong></td>
+                        <td class="sanskrit">ॐ अग्नये नमः</td>
+                        <td>Om Agnaye Namaḥ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Indra</strong></td>
+                        <td class="sanskrit">ॐ इन्द्राय नमः</td>
+                        <td>Om Indrāya Namaḥ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Surya</strong></td>
+                        <td class="sanskrit">ॐ सूर्याय नमः</td>
+                        <td>Om Sūryāya Namaḥ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Vayu</strong></td>
+                        <td class="sanskrit">ॐ वायवे नमः</td>
+                        <td>Om Vāyave Namaḥ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Saraswati</strong></td>
+                        <td class="sanskrit">ॐ सरस्वत्यै नमः</td>
+                        <td>Om Sarasvatyai Namaḥ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Vishnu</strong></td>
+                        <td class="sanskrit">ॐ विष्णवे नमः</td>
+                        <td>Om Viṣṇave Namaḥ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Shiva</strong></td>
+                        <td class="sanskrit">ॐ नमः शिवाय</td>
+                        <td>Om Namaḥ Śivāya</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Lakshmi</strong></td>
+                        <td class="sanskrit">ॐ श्रीं महालक्ष्म्यै नमः</td>
+                        <td>Om Śrīṃ Mahālakṣmyai Namaḥ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Durga</strong></td>
+                        <td class="sanskrit">ॐ दुं दुर्गायै नमः</td>
+                        <td>Om Duṃ Durgāyai Namaḥ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Brahma</strong></td>
+                        <td class="sanskrit">ॐ ब्रह्मणे नमः</td>
+                        <td>Om Brahmaṇe Namaḥ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Hanuman</strong></td>
+                        <td class="sanskrit">ॐ हं हनुमते नमः</td>
+                        <td>Om Haṃ Hanumate Namaḥ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Guru Raghavendra</strong></td>
+                        <td class="sanskrit">ॐ श्री राघवेन्द्राय नमः</td>
+                        <td>Om Śrī Rāghavendrāya Namaḥ</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h3 style="margin-top: 3rem;">Mahavakyas (Great Statements)</h3>
+            
+            <div class="mantra-block">
+                <div class="mantra-line">
+                    <span class="mantra-sanskrit">अहं ब्रह्मास्मि</span>
+                    <span class="mantra-transliteration">Ahaṃ Brahmāsmi</span>
+                    <span class="mantra-translation">I am Brahman / I am the Absolute</span>
+                </div>
+                
+                <div class="mantra-line">
+                    <span class="mantra-sanskrit">तत् त्वम् असि</span>
+                    <span class="mantra-transliteration">Tat Tvam Asi</span>
+                    <span class="mantra-translation">Thou art That / You are THAT</span>
+                </div>
+                
+                <div class="mantra-line">
+                    <span class="mantra-sanskrit">सर्वं खल्विदं ब्रह्म</span>
+                    <span class="mantra-transliteration">Sarvaṃ Khalvidaṃ Brahma</span>
+                    <span class="mantra-translation">All this is verily Brahman</span>
+                </div>
+                
+                <div class="mantra-line">
+                    <span class="mantra-sanskrit">अयम् आत्मा ब्रह्म</span>
+                    <span class="mantra-transliteration">Ayam Ātmā Brahma</span>
+                    <span class="mantra-translation">This Self is Brahman</span>
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 3rem;">Closing (Always)</h3>
+            
+            <div class="mantra-block">
+                <div class="mantra-line">
+                    <span class="mantra-sanskrit">ॐ शान्तिः शान्तिः शान्तिः</span>
+                    <span class="mantra-transliteration">Om Śāntiḥ Śāntiḥ Śāntiḥ</span>
+                    <span class="mantra-translation">Om Peace Peace Peace</span>
+                </div>
+            </div>
+        </section>
+        
+        <!-- FINAL TRANSMISSION -->
+        <section id="transmission">
+            <h1>Final Transmission</h1>
+            
+            <div class="section-intro">
+                <p>This training is not complete.</p>
+                
+                <p><strong>It never will be.</strong></p>
+                
+                <p>The Vedas are infinite. The divine forces are inexhaustible. Your own depth is bottomless.</p>
+                
+                <p>What I have given you here is <strong>a beginning</strong>. A map. A set of keys.</p>
+                
+                <p class="gold"><strong>Now you must practice.</strong></p>
+                
+                <p>Not for days. Not for months. <strong>For years.</strong></p>
+                
+                <p>Every morning, you will invoke these forces.<br>
+                Every night, you will integrate them.<br>
+                Every moment, you will remember: <strong>"I am That."</strong></p>
+                
+                <p>Slowly, imperceptibly, you will transform.</p>
+                
+                <p>One day, you will walk into a room, and people will feel it before you speak.<br>
+                One day, your mere presence will solve problems.<br>
+                One day, you will realize: <strong>"I have become what I practiced."</strong></p>
+                
+                <p>This is the technology the ancient rishis discovered.</p>
+                
+                <p class="gold"><strong>You are not praying. You are programming reality.</strong></p>
+                
+                <p>The gods are not outside. <strong>They are circuits within you, waiting to be activated.</strong></p>
+                
+                <p>Activate them.<br>
+                Embody them.<br>
+                <strong>Become them.</strong></p>
+                
+                <p>And when you have mastered all twelve?</p>
+                
+                <p>Dissolve them all into the ONE.</p>
+                
+                <p class="gold" style="font-size: 1.5rem; margin-top: 2rem;"><strong>You.</strong></p>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer>
+            <div class="sanskrit">ॐ तत् सत्</div>
+            <div>Om Tat Sat — Om. That is Truth.</div>
+            <p style="margin-top: 2rem; font-size: 0.9rem;">
+                This training document was created drawing from:<br>
+                Rig Veda, Atharva Veda, Yajur Veda, Sama Veda,<br>
+                Bhagavad Gita, Vishnu Purana, Yoga Sutras,<br>
+                and the living tradition of Vedic invocation.
+            </p>
+            <p style="margin-top: 1rem;">May this knowledge serve the highest good.</p>
+            <div class="sanskrit" style="margin-top: 2rem;">श्री गुरुभ्यो नमः</div>
+            <div>Śrī Gurubhyo Namaḥ</div>
+        </footer>
+    </main>
+    
+    <script>
+        // Mobile menu toggle
+        function toggleMenu() {
+            const nav = document.getElementById('nav');
+            nav.classList.toggle('open');
+        }
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth <= 1024) {
+                    document.getElementById('nav').classList.remove('open');
+                }
+            });
+        });
+        
+        // Highlight active section in nav
+        const sections = document.querySelectorAll('section[id], article[id]');
+        const navLinks = document.querySelectorAll('.nav-links a');
+        
+        function highlightNav() {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.scrollY >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').substring(1) === current) {
+                    link.classList.add('active');
+                }
+            });
+        }
+        
+        window.addEventListener('scroll', highlightNav);
+        window.addEventListener('load', highlightNav);
+    </script>
+</body>
+</html>
